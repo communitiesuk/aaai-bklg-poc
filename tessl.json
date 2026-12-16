@@ -1,0 +1,12 @@
+{
+  "name": "aaai-bklg-poc",
+  "mode": "vendored",
+  "dependencies": {
+    "mhclg-aaai/myelin": {
+      "version": "0.6.2"
+    }
+  },
+  "agents": [
+    "claude-code"
+  ]
+}
